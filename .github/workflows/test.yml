@@ -51,7 +51,7 @@ jobs:
         with:
           rosdistro: ${{ matrix.ros_distribution }}
           packages: roscpp_tutorials
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: "24.x"
       - run: .github/workflows/build-and-test.sh
@@ -85,7 +85,7 @@ jobs:
         with:
           rosdistro: ${{ matrix.ros_distribution }}
           packages: osrf_testing_tools_cpp
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: "24.x"
       - run: .github/workflows/build-and-test.sh
@@ -226,7 +226,7 @@ jobs:
         with:
           rosdistro: ${{ matrix.ros_distribution }}
           packages: osrf_testing_tools_cpp
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: "24.x"
       - run: .github/workflows/build-and-test.sh
@@ -306,7 +306,7 @@ jobs:
         with:
           rosdistro: ${{ matrix.ros_distribution }}
           packages: osrf_testing_tools_cpp
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: "24.x"
       - run: .github/workflows/build-and-test.sh
@@ -541,7 +541,7 @@ jobs:
         with:
           rosdistro: ${{ matrix.ros_distribution }}
           packages: osrf_testing_tools_cpp
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: "24.x"
       - run: .github/workflows/build-and-test.sh
