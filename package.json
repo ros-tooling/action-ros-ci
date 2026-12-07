@@ -44,7 +44,7 @@
 		"@types/node": "^24.19.2",
 		"@vercel/ncc": "^0.45.0",
 		"acorn": "^8.19.0",
-		"eslint": "^10.15.0",
+		"eslint": "^10.16.0",
 		"eslint-config-prettier": "^10.1.8",
 		"eslint-plugin-prettier": "^5.5.7",
 		"globals": "^17.14.0",
